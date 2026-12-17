@@ -8,8 +8,11 @@ from langchain.tools import tool
 # 1. Define configuration variables
 smtp_server = "smtp.gmail.com"
 smtp_port = 587              
-sender_email = "prateek29mishra@gmail.com"
-password = "czjl ttvi nnyg vftx"  
+
+# Enter Your Gmail in place of example@gmail.com
+sender_email = "example@gmail.com"
+# Enter Your Gmail App Password like: szfv dgbd oklk kjdc 
+password = "dsjh bvnz dsvf sbfn"  
 
 def send_email_by_gmail(to:str, subject:str, body_text:str):
     message = MIMEMultipart()
